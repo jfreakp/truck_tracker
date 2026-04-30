@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/flutter/**)",
+      "Read(//c/Users/jfreakp/AppData/Local/Android/sdk/**)",
+      "Bash(netstat -ano)",
+      "Bash(ipconfig)",
+      "Bash(netsh advfirewall:*)"
+    ]
+  }
+}
